@@ -1,0 +1,1 @@
+Student Information Management System. CopyRight@ 2018.
